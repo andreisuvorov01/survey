@@ -1,0 +1,620 @@
+/**
+ * Corporate Design Styles for local_survey plugin
+ * Professional, clean, and modern interface for Moodle 5.1.3
+ *
+ * @package    local_survey
+ * @copyright  2024 Your Name
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
+/* ========================================
+   Hide page header in plugin pages
+   ======================================== */
+
+#page-header {
+    display: none !important;
+}
+
+/* ========================================
+   CSS Variables - Corporate Color Palette
+   ======================================== */
+
+:root {
+    --survey-primary: #1a365d;
+    --survey-primary-light: #2c5282;
+    --survey-primary-dark: #0f2744;
+    --survey-secondary: #2563eb;
+    --survey-secondary-light: #3b82f6;
+    --survey-secondary-dark: #1e40af;
+    --survey-success: #059669;
+    --survey-warning: #d97706;
+    --survey-danger: #dc2626;
+    --survey-light-bg: #f8fafc;
+    --survey-card-bg: #ffffff;
+    --survey-border: #e2e8f0;
+    --survey-border-light: #f1f5f9;
+    --survey-text: #1e293b;
+    --survey-text-secondary: #475569;
+    --survey-text-muted: #64748b;
+}
+
+/* ========================================
+   Tables
+   ======================================== */
+
+.generaltable {
+    width: 100% !important;
+    margin-bottom: 2rem !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    background: var(--survey-card-bg) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    border: 1px solid var(--survey-border) !important;
+}
+
+.generaltable thead th {
+    background: linear-gradient(180deg, var(--survey-primary) 0%, var(--survey-primary-dark) 100%) !important;
+    color: #ffffff !important;
+    padding: 1rem 1.25rem !important;
+    text-align: left !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.05em !important;
+    border: none !important;
+}
+
+.generaltable tbody tr {
+    transition: all 0.2s ease !important;
+    border-bottom: 1px solid var(--survey-border-light) !important;
+    background: var(--survey-card-bg) !important;
+}
+
+.generaltable tbody tr:hover {
+    background-color: var(--survey-light-bg) !important;
+}
+
+.generaltable tbody td {
+    padding: 1rem 1.25rem !important;
+    vertical-align: middle !important;
+    color: var(--survey-text) !important;
+    font-size: 0.95rem !important;
+}
+
+/* ========================================
+   Badges
+   ======================================== */
+
+.badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 0.4rem 0.875rem !important;
+    border-radius: 20px !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.025em !important;
+    text-transform: uppercase !important;
+}
+
+.badge-success {
+    background-color: rgba(5, 150, 105, 0.12) !important;
+    color: var(--survey-success) !important;
+    border: 1px solid rgba(5, 150, 105, 0.2) !important;
+}
+
+.badge-info {
+    background-color: rgba(37, 99, 235, 0.12) !important;
+    color: var(--survey-secondary) !important;
+    border: 1px solid rgba(37, 99, 235, 0.2) !important;
+}
+
+.badge-warning {
+    background-color: rgba(217, 119, 6, 0.12) !important;
+    color: var(--survey-warning) !important;
+    border: 1px solid rgba(217, 119, 6, 0.2) !important;
+}
+
+.badge-secondary {
+    background-color: rgba(100, 116, 139, 0.12) !important;
+    color: var(--survey-text-muted) !important;
+    border: 1px solid rgba(100, 116, 139, 0.2) !important;
+}
+
+.badge::before {
+    content: '' !important;
+    display: inline-block !important;
+    width: 6px !important;
+    height: 6px !important;
+    border-radius: 50% !important;
+    margin-right: 0.5rem !important;
+}
+
+.badge-success::before {
+    background-color: var(--survey-success) !important;
+}
+
+.badge-info::before {
+    background-color: var(--survey-secondary) !important;
+}
+
+.badge-warning::before {
+    background-color: var(--survey-warning) !important;
+}
+
+.badge-secondary::before {
+    background-color: var(--survey-text-muted) !important;
+}
+
+/* ========================================
+   Buttons
+   ======================================== */
+
+.btn {
+    padding: 0.625rem 1.5rem !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    transition: all 0.2s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    letter-spacing: 0.025em !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--survey-secondary) 0%, var(--survey-secondary-dark) 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--survey-secondary-light) 0%, var(--survey-secondary) 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.btn-secondary {
+    background-color: var(--survey-text-secondary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--survey-text) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.btn-sm {
+    padding: 0.4rem 1rem !important;
+    font-size: 0.85rem !important;
+}
+
+.btn-lg {
+    padding: 0.875rem 2rem !important;
+    font-size: 1rem !important;
+}
+
+/* ========================================
+   Survey Card
+   ======================================== */
+
+.survey-card {
+    background: var(--survey-card-bg) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    margin-bottom: 2rem !important;
+    overflow: hidden !important;
+    border: 1px solid var(--survey-border) !important;
+}
+
+.survey-card-header {
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-light) 100%) !important;
+    color: #ffffff !important;
+    padding: 1.5rem 2rem !important;
+    border-bottom: 3px solid var(--survey-secondary) !important;
+}
+
+.survey-card-header h3 {
+    margin: 0 !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+}
+
+.survey-card-header--no-intro {
+    border-bottom: none !important;
+    border-radius: 12px !important;
+}
+
+.survey-card-body {
+    padding: 2rem !important;
+}
+
+/* ========================================
+   Survey Intro
+   ======================================== */
+
+.survey-intro {
+    padding: 1.5rem 2rem !important;
+    background: linear-gradient(135deg, var(--survey-light-bg) 0%, #ffffff 100%) !important;
+    border-left: 4px solid var(--survey-secondary) !important;
+    border-radius: 0 8px 8px 0 !important;
+    margin-bottom: 2rem !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    color: var(--survey-text-secondary) !important;
+    line-height: 1.6 !important;
+}
+
+/* ========================================
+   Question Blocks
+   ======================================== */
+
+.question-block {
+    background: var(--survey-card-bg) !important;
+    border: 2px solid var(--survey-border) !important;
+    border-radius: 8px !important;
+    padding: 2rem !important;
+    margin-bottom: 2rem !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.2s ease !important;
+}
+
+.question-block:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    border-color: var(--survey-secondary) !important;
+}
+
+.question-block__number {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 40px !important;
+    height: 40px !important;
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-light) 100%) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+    margin-right: 1rem !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.question-block__text {
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+    color: var(--survey-text) !important;
+    line-height: 1.5 !important;
+}
+
+.question-block__type {
+    display: inline-block !important;
+    font-size: 0.75rem !important;
+    color: var(--survey-text-muted) !important;
+    background: var(--survey-light-bg) !important;
+    padding: 0.35rem 0.875rem !important;
+    border-radius: 12px !important;
+    margin-top: 1rem !important;
+    margin-bottom: 1.5rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    border: 1px solid var(--survey-border-light) !important;
+}
+
+/* ========================================
+   Answer Options
+   ======================================== */
+
+.answer-option {
+    display: flex !important;
+    align-items: center !important;
+    padding: 1rem 1.25rem !important;
+    border: 2px solid var(--survey-border) !important;
+    border-radius: 6px !important;
+    margin-bottom: 0.75rem !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+    background: var(--survey-card-bg) !important;
+    color: var(--survey-text) !important;
+    font-size: 0.95rem !important;
+}
+
+.answer-option:hover {
+    background-color: var(--survey-light-bg) !important;
+    border-color: var(--survey-secondary-light) !important;
+    transform: translateX(4px) !important;
+}
+
+.answer-option:has(input:checked) {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(37, 99, 235, 0.12) 100%) !important;
+    border-color: var(--survey-secondary) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+    font-weight: 500 !important;
+}
+
+.answer-option input[type="radio"],
+.answer-option input[type="checkbox"] {
+    margin-right: 1rem !important;
+    width: 20px !important;
+    height: 20px !important;
+    accent-color: var(--survey-secondary) !important;
+    cursor: pointer !important;
+}
+
+/* ========================================
+   Form Controls
+   ======================================== */
+
+.survey-form .form-control,
+textarea.form-control {
+    border: 2px solid var(--survey-border) !important;
+    border-radius: 6px !important;
+    padding: 0.75rem 1rem !important;
+    transition: all 0.2s ease !important;
+    font-size: 0.95rem !important;
+    width: 100% !important;
+    background: var(--survey-card-bg) !important;
+    color: var(--survey-text) !important;
+}
+
+.survey-form .form-control:focus,
+textarea.form-control:focus {
+    border-color: var(--survey-secondary) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+    outline: none !important;
+}
+
+.survey-form label {
+    font-weight: 600 !important;
+    color: var(--survey-text) !important;
+    margin-bottom: 0.5rem !important;
+    font-size: 0.95rem !important;
+}
+
+/* ========================================
+   Form Actions
+   ======================================== */
+
+.survey-form__actions {
+    display: flex !important;
+    gap: 1rem !important;
+    margin-top: 2rem !important;
+    padding-top: 2rem !important;
+    border-top: 2px solid var(--survey-border-light) !important;
+}
+
+.btn-survey-primary {
+    background: linear-gradient(135deg, var(--survey-secondary) 0%, var(--survey-secondary-dark) 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    padding: 0.875rem 2rem !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-survey-primary:hover {
+    background: linear-gradient(135deg, var(--survey-secondary-light) 0%, var(--survey-secondary) 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.btn-survey-outline {
+    background: transparent !important;
+    border: 2px solid var(--survey-text-secondary) !important;
+    color: var(--survey-text-secondary) !important;
+    padding: 0.875rem 2rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    text-decoration: none !important;
+}
+
+.btn-survey-outline:hover {
+    background: var(--survey-text-secondary) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+}
+
+/* ========================================
+   Question Items (Edit Form)
+   ======================================== */
+
+.question-item {
+    background: var(--survey-card-bg) !important;
+    border: 2px solid var(--survey-border) !important;
+    border-radius: 8px !important;
+    padding: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.2s ease !important;
+}
+
+.question-item:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    border-color: var(--survey-secondary-light) !important;
+}
+
+.question-item__header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 1rem !important;
+    padding-bottom: 1rem !important;
+    border-bottom: 2px solid var(--survey-border-light) !important;
+}
+
+.question-item__number {
+    display: flex !important;
+    align-items: center !important;
+    font-weight: 600 !important;
+    color: var(--survey-primary) !important;
+    font-size: 1rem !important;
+}
+
+.question-item__number span {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-light) 100%) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    margin-right: 0.75rem !important;
+    font-size: 0.9rem !important;
+    font-weight: 700 !important;
+}
+
+/* ========================================
+   Options Container
+   ======================================== */
+
+.options-container {
+    margin-top: 1rem !important;
+    padding: 1.25rem !important;
+    background: var(--survey-light-bg) !important;
+    border-radius: 6px !important;
+    border: 1px solid var(--survey-border-light) !important;
+}
+
+.options-container__title {
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    color: var(--survey-text-secondary) !important;
+    margin-bottom: 1rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+}
+
+.option-item {
+    display: flex !important;
+    align-items: center !important;
+    margin-bottom: 0.75rem !important;
+    gap: 0.75rem !important;
+}
+
+.option-item input {
+    flex: 1 !important;
+}
+
+/* ========================================
+   Results Page
+   ======================================== */
+
+.question-results {
+    background: var(--survey-card-bg) !important;
+    border-radius: 8px !important;
+    padding: 2rem !important;
+    margin-bottom: 2rem !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid var(--survey-border) !important;
+}
+
+.question-text {
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    color: var(--survey-primary) !important;
+    margin-bottom: 0.5rem !important;
+    line-height: 1.4 !important;
+}
+
+.question-type {
+    font-size: 0.85rem !important;
+    color: var(--survey-text-muted) !important;
+    font-weight: 500 !important;
+}
+
+.total-respondents {
+    background: linear-gradient(135deg, var(--survey-light-bg) 0%, #ffffff 100%) !important;
+    padding: 1.25rem 1.75rem !important;
+    border-radius: 8px !important;
+    border-left: 4px solid var(--survey-success) !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    color: var(--survey-text) !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    margin-bottom: 2rem !important;
+}
+
+.table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    margin-top: 1rem !important;
+}
+
+.table thead th {
+    background: var(--survey-light-bg) !important;
+    padding: 0.875rem 1rem !important;
+    font-weight: 600 !important;
+    color: var(--survey-text) !important;
+    text-align: left !important;
+    border-bottom: 2px solid var(--survey-border) !important;
+    font-size: 0.9rem !important;
+}
+
+.table tbody td {
+    padding: 0.875rem 1rem !important;
+    border-bottom: 1px solid var(--survey-border-light) !important;
+    color: var(--survey-text-secondary) !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(248, 250, 252, 0.5) !important;
+}
+
+.list-group {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.list-group-item {
+    padding: 1rem 1.25rem !important;
+    background: var(--survey-light-bg) !important;
+    border: 1px solid var(--survey-border-light) !important;
+    margin-bottom: 0.5rem !important;
+    border-radius: 6px !important;
+    color: var(--survey-text-secondary) !important;
+    line-height: 1.6 !important;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+@media (max-width: 768px) {
+    .survey-card-header,
+    .survey-card-body {
+        padding: 1.25rem !important;
+    }
+    
+    .question-block {
+        padding: 1.25rem !important;
+    }
+    
+    .survey-form__actions {
+        flex-direction: column !important;
+    }
+    
+    .btn {
+        width: 100% !important;
+    }
+    
+    .generaltable {
+        font-size: 0.85rem !important;
+    }
+}
